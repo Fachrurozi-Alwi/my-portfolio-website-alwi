@@ -102,14 +102,14 @@ const PORTFOLIO_DATA = {
         },
         {
           "label": "See Projects",
-          "url": "https://docs.google.com/spreadsheets/d/1-S3azJJzTph2tS-Zq2KYIFs9rZpwWoa_vwYuiV_igVo/edit?usp=sharing"
+          "url": "https://drive.google.com/drive/folders/1tArrRndWNzsNmX8MY_Vch9cvHgH6KHUu?usp=sharing"
         },
       ],
       "cover": "assets/image-1.png"
     },
     {
       "id": "2",
-      "title": "Testing ElogisticJavas Web",
+      "title": "Testing ElogisticJavas Website",
       "description": "Objective: Verify that the Login, Quotation, Sales Order, and Purchase Order Customer features work as expected and uncover defects before release. Scope: Executed 150+ test cases covering functional behavior, data accuracy, input validation, and transaction processing. Results: Identified 8 bugs, including 1 critical in dev, and documented each in a bug report to support prioritization and resolution.",
       "technologies": [
         "Functional Testing",
