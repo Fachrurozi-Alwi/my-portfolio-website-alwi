@@ -55,20 +55,29 @@ body.dark .muted { color: var(--gray-400); }
 /* Navbar */
 .navbar { position: fixed; top: 0; z-index: 50; width: 100%; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.05); }
 body.dark .navbar { background: #030712; }
-.navbar-inner { display: flex; align-items: center; justify-content: space-between; height: 4.5rem; padding: .5rem 1rem; max-width: 64rem; margin: 0 auto; }
+.navbar-inner { position: relative; display: flex; align-items: center; justify-content: flex-end; height: 4.5rem; padding: .5rem 1rem; max-width: 64rem; margin: 0 auto; }
 @media (min-width: 768px) { .navbar-inner { padding: .5rem 1.5rem; } }
 .navbar-inner > a img { width: 60px; height: 60px; }
 .nav-links { display: none; gap: 1rem; align-items: center; }
 .nav-links a { font-size: .875rem; transition: color .15s; color: #6b7280; }
 .nav-links a:hover { color: hsl(var(--primary)); }
 body.dark .nav-links a:hover, body.dark .mobile-menu a:hover { color: #f9fafb; }
-.theme-toggle { color: #6b7280; display: inline-flex; align-items: center; }
+.navbar-actions { display: flex; align-items: center; gap: .75rem; }
+.theme-toggle { width: 2.25rem; height: 2.25rem; color: #6b7280; display: inline-flex; align-items: center; justify-content: center; }
+.mobile-menu .theme-toggle { display: none; }
 .theme-toggle .sun { display: none; }
 body.dark .theme-toggle .sun { display: block; }
 body.dark .theme-toggle .moon { display: none; }
 .menu-btn { display: inline-flex; align-items: center; justify-content: center; width: 2.25rem; height: 2.25rem; border: 1px solid hsl(var(--border)); border-radius: calc(var(--radius) - 2px); box-shadow: 0 1px 2px rgba(0,0,0,.05); background: hsl(var(--background)); }
 .menu-btn:hover { background: hsl(var(--accent)); }
-@media (min-width: 1024px) { .navbar-inner { justify-content: center; } .nav-links { display: flex; } .menu-btn { display: none; } }
+@media (min-width: 1024px) {
+  .nav-links { position: absolute; left: 50%; display: flex; transform: translateX(-50%); }
+  .menu-btn { display: none; }
+}
+@media (max-width: 1023px) {
+  .navbar-actions > .theme-toggle { display: none; }
+  .mobile-menu .theme-toggle { display: inline-flex; }
+}
 .spacer { height: 5rem; }
 
 /* Mobile drawer */
