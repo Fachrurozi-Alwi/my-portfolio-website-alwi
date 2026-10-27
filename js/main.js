@@ -26,17 +26,20 @@
   applyTheme(getTheme());
 
   /* Navbar + footer (shared) */
-  const links = D.visual.navbar.links
-    .map((l) => '<a href="' + (inBlog ? root + "index.html" : "") + esc(l.path) + '">' + esc(l.label) + "</a>")
-    .join("");
+  const linkItems = D.visual.navbar.links
+    .map((l) => '<a href="' + (inBlog ? root + "index.html" : "") + esc(l.path) + '">' + esc(l.label) + "</a>");
+  const links = linkItems.join("");
+  const mobileLinks = [...linkItems];
+  mobileLinks.unshift(toggle);
   $("#navbar").outerHTML =
     '<header class="navbar"><div class="navbar-inner">' +
-    '<nav class="nav-links">' + toggle + links + "</nav>" +
-    '<button class="menu-btn" type="button" aria-label="Toggle navigation menu">' + icons.menu + "</button>" +
+    '<nav class="nav-links">' + links + "</nav>" +
+    '<div class="navbar-actions">' + toggle +
+    '<button class="menu-btn" type="button" aria-label="Toggle navigation menu">' + icons.menu + "</button></div>" +
     "</div></header>" +
     '<div class="overlay"></div>' +
     '<aside class="mobile-menu"><button class="close" type="button" aria-label="Close">' + icons.close + "</button>" +
-    '<div class="mobile-menu-links">' + toggle + links + "</div></aside>" +
+    '<div class="mobile-menu-links">' + mobileLinks.join("") + "</div></aside>" +
     '<div class="spacer"></div>';
   $("#footer").outerHTML =
     '<footer class="footer"><p>© 2026 Fachrurozi Alwi. Made with HTML, CSS, and JavaScript';
