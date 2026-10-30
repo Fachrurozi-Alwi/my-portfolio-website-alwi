@@ -159,8 +159,8 @@ const PORTFOLIO_DATA = {
       "company": "PT Javas Karya Tungga",
       "companyWebsite": "#!",
       "role": "QA Tester - Internship",
-      "startDate": "Sep 2026",
-      "endDate": "Present",
+      "startDate": "01 Sep 2026",
+      "endDate": "30 Oct 2026",
       "technologies": [
         "Postman",
         "Trello",
@@ -179,8 +179,8 @@ const PORTFOLIO_DATA = {
       "company": "PT GYN Makmur Abadi",
       "companyWebsite": "#!",
       "role": "IT Support",
-      "startDate": "Jul 2024",
-      "endDate": "Jul 2025",
+      "startDate": "15 Jul 2024",
+      "endDate": "15 Jul 2025",
       "keyResponsibilities": [
         "Diagnosed and resolved hardware and software issues through systematic troubleshooting and root cause analysis.",
         "Investigated Windows operating system issues, performed recovery procedures, and verified system functionality after troubleshooting.",
