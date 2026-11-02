@@ -102,7 +102,7 @@ const PORTFOLIO_DATA = {
         },
         {
           "label": "See Projects",
-          "url": "https://drive.google.com/drive/folders/1tArrRndWNzsNmX8MY_Vch9cvHgH6KHUu?usp=sharing"
+          "url": "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing"
         },
       ],
       "cover": "assets/image-1.png"
@@ -124,7 +124,7 @@ const PORTFOLIO_DATA = {
         },
         {
           "label": "See Projects",
-          "url": "#!"
+          "url": "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing"
         },
       ],
       "cover": "assets/image-2.png"
@@ -147,7 +147,7 @@ const PORTFOLIO_DATA = {
         },
         {
           "label": "See Projects",
-          "url": "#!"
+          "url": "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing"
         }
       ],
       "cover": "assets/image-3.png"
