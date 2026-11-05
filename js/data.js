@@ -73,7 +73,7 @@ const PORTFOLIO_DATA = {
       "JSON"
     ],
     "automation": [
-      "Selenium Basic",
+      "Playwright Basic",
       "JavaScript",
       "Git & GitHub"
     ],
