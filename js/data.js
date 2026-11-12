@@ -74,6 +74,7 @@ const PORTFOLIO_DATA = {
     ],
     "automation": [
       "Playwright Basic",
+      "Playwright Basic",
       "JavaScript",
       "Git & GitHub"
     ],
@@ -103,6 +104,7 @@ const PORTFOLIO_DATA = {
         {
           "label": "See Projects",
           "url": "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing"
+          "url": "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing"
         },
       ],
       "cover": "assets/image-1.png"
@@ -124,6 +126,7 @@ const PORTFOLIO_DATA = {
         },
         {
           "label": "See Projects",
+          "url": "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing"
           "url": "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing"
         },
       ],
@@ -148,6 +151,7 @@ const PORTFOLIO_DATA = {
         {
           "label": "See Projects",
           "url": "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing"
+          "url": "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing"
         }
       ],
       "cover": "assets/image-3.png"
@@ -159,6 +163,8 @@ const PORTFOLIO_DATA = {
       "company": "PT Javas Karya Tungga",
       "companyWebsite": "#!",
       "role": "QA Tester - Internship",
+      "startDate": "01 Sep 2026",
+      "endDate": "30 Oct 2026",
       "startDate": "01 Sep 2026",
       "endDate": "30 Oct 2026",
       "technologies": [
@@ -179,6 +185,8 @@ const PORTFOLIO_DATA = {
       "company": "PT GYN Makmur Abadi",
       "companyWebsite": "#!",
       "role": "IT Support",
+      "startDate": "15 Jul 2024",
+      "endDate": "15 Jul 2025",
       "startDate": "15 Jul 2024",
       "endDate": "15 Jul 2025",
       "keyResponsibilities": [
