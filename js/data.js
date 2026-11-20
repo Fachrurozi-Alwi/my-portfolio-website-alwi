@@ -162,10 +162,10 @@ const PORTFOLIO_DATA = {
       "id": "1",
       "company": "PT Javas Karya Tungga",
       "companyWebsite": "#!",
-      "role": "QA Tester - Internship",
-      "startDate": "01 Sep 2026",
+      "role": "QA Engineer (Manual) - Internship",
+      "startDate": "04 Mei 2026",
       "endDate": "30 Oct 2026",
-      "startDate": "01 Sep 2026",
+      "startDate": "04 Mei 2026",
       "endDate": "30 Oct 2026",
       "technologies": [
         "Postman",
