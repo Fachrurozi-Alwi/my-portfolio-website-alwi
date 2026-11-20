@@ -153,9 +153,9 @@ const PORTFOLIO_DATA = {
       company: "PT Javas Karya Tungga",
       companyWebsite: "#!",
       role: "QA Engineer (Manual) - Internship",
-      startDate: "04 Mei 2026",
+      startDate: "04 May 2026",
       endDate: "30 Oct 2026",
-      startDate: "04 Mei 2026",
+      startDate: "04 May 2026",
       endDate: "30 Oct 2026",
       technologies: ["Postman", "Trello", "Spreadsheet"],
       keyResponsibilities: [
