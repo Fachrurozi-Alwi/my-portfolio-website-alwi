@@ -152,7 +152,7 @@ const PORTFOLIO_DATA = {
       id: "1",
       company: "PT Javas Karya Tungga",
       companyWebsite: "#!",
-      role: "QA Engineer (Manual) - Internship",
+      role: "QA Manual Engineer - Project Based",
       startDate: "04 May 2026",
       endDate: "30 Oct 2026",
       startDate: "04 May 2026",
