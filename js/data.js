@@ -100,7 +100,7 @@ const PORTFOLIO_DATA = {
       id: "1",
       title: "Manual Testing - OrangeHRM",
       description:
-        "Objective: Performed end-to-end manual testing on OrangeHRM across the Login, Employee, and PIM modules. Designed test cases, executed positive and negative scenarios, and logged defects with clear reproduction steps, evidence, and severity ratings. Maintained structured, traceable test documentation that enabled developers to resolve issues faster.",
+        "Performed end-to-end manual testing on OrangeHRM across the Login, Employee, and PIM modules. Designed test cases, executed positive and negative scenarios, and logged defects with clear reproduction steps, evidence, and severity ratings. Maintained structured, traceable test documentation that enabled developers to resolve issues faster.",
       technologies: [
         "Manual Testing",
         "Test Scenario",
@@ -123,7 +123,7 @@ const PORTFOLIO_DATA = {
       id: "2",
       title: "Manual Testing - ELogistic Javas",
       description:
-        "Objective: Tested the quote-to-delivery workflow of a logistics ERP (Login, Quotation, Sales Order, Delivery Order, Purchase Order Customer). Designed positive and negative test cases, validated approvals and cross-module status consistency, and reported defects with reproduction steps, evidence, and severity, accelerating bug resolution for the dev team.",
+        "Tested the quote-to-delivery workflow of a logistics ERP (Login, Quotation, Sales Order, Delivery Order, Purchase Order Customer). Designed positive and negative test cases, validated approvals and cross-module status consistency, and reported defects with reproduction steps, evidence, and severity, accelerating bug resolution for the dev team.",
       technologies: [
         "Manual Testing",
         "Test Scenario",
