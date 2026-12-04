@@ -70,9 +70,12 @@ const PORTFOLIO_DATA = {
     ],
     apiTesting: ["Postman", "REST API", "JSON"],
     automation: [
-      "Playwright Basic",
-      "Playwright Basic",
-      "JavaScript",
+      "Katalon Studio",
+      "Playwright",
+      "TypeScript",
+      "Groovy",
+      "Selenium WebDriver",
+      "Page Object Model",
       "Git & GitHub",
     ],
     supportingTools: [
