@@ -80,8 +80,10 @@ const PORTFOLIO_DATA = {
     ],
     supportingTools: [
       "Trello",
-      "Spreadsheet",
-      "Basic SQL",
+      "Jira",
+      "TestRail",
+      "Excel / Google Sheets",
+      "SQL",
       "Requirement Analysis",
       "Agile / Scrum",
     ],
