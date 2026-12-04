@@ -86,10 +86,15 @@ const PORTFOLIO_DATA = {
   projects: [
     {
       id: "1",
-      title: "Testing OrangeHRM Website",
+      title: "Manual Testing - OrangeHRM",
       description:
-        "Objective: Verify that the Login, Admin, and Employee PIM features of OrangeHRM work as expected. Scope: 100+ test cases executed, 6 bugs found (1 critical). Results: Found 6 defects in validation messages, password visibility, and password reset. Recommended consistent error messages, a working show/hide password toggle, and proper handling of unregistered usernames.",
-      technologies: ["Manual Testing", "Test Case Design", "Bug Reporting"],
+        "Objective: Performed end-to-end manual testing on OrangeHRM across the Login, Employee, and PIM modules. Designed test cases, executed positive and negative scenarios, and logged defects with clear reproduction steps, evidence, and severity ratings. Maintained structured, traceable test documentation that enabled developers to resolve issues faster.",
+      technologies: [
+        "Manual Testing",
+        "Test Scenario",
+        "Test Case",
+        "Bug Reporting",
+      ],
       links: [
         {
           github: "Open Repository",
@@ -105,12 +110,14 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "2",
-      title: "Testing ElogisticJavas Website",
+      title: "Manual Testing - E-Logistic Javas",
       description:
-        "Objective: Verify that the Login, Quotation, Sales Order, and Purchase Order Customer features work as expected and uncover defects before release. Scope: Executed 150+ test cases covering functional behavior, data accuracy, input validation, and transaction processing. Results: Identified 8 bugs, including 1 critical in dev, and documented each in a bug report to support prioritization and resolution.",
+        "Objective: Tested the quote-to-delivery workflow of a logistics ERP (Login, Quotation, Sales Order, Delivery Order, Purchase Order Customer). Designed positive and negative test cases, validated approvals and cross-module status consistency, and reported defects with reproduction steps, evidence, and severity, accelerating bug resolution for the dev team.",
       technologies: [
-        "Functional Testing",
-        "Test Case Design",
+        "Manual Testing",
+        "Test Scenario",
+        "Test Case",
+        "Test Execution",
         "Bug Reporting",
         "API Testing",
       ],
@@ -129,10 +136,15 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "3",
-      title: "API Testing - ElogisticJavas",
+      title: "Automation Testing - Cura Healthcare",
       description:
-        "Validated selected API endpoints through positive and negative testing scenarios, ensuring correct functionality, response status codes, and data accuracy. By developing Postman collections and executing structured test cases, I successfully identified defects and documented them in a detailed API testing report to guarantee reliable backend behavior.",
-      technologies: ["Postman", "REST API", "JSON", "HTTP Code", "HTTP Status"],
+        "Built an automated end-to-end test suite for the CURA Healthcare web app with Katalon Studio (Groovy, Selenium WebDriver), covering login positive/negative scenarios, appointment booking, and a full Login → Booking → Confirmation → Logout flow. Version-controlled on GitHub.",
+      technologies: [
+        "Katalon Studio",
+        "Groovy",
+        "Selenium WebDriver",
+        "Git & GitHub",
+      ],
       links: [
         {
           github: "Open Repository",
