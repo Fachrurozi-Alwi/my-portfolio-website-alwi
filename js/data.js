@@ -102,15 +102,14 @@ const PORTFOLIO_DATA = {
         },
         {
           label: "See Projects",
-          url: "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing",
-          url: "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing",
+          url: "https://drive.google.com/drive/folders/1CdhJylaDm5yDCB2PDorciT6593G7Y-jI?usp=sharing",
         },
       ],
       cover: "assets/image-1.png",
     },
     {
       id: "2",
-      title: "Manual Testing - E-Logistic Javas",
+      title: "Manual Testing - ELogistic Javas",
       description:
         "Objective: Tested the quote-to-delivery workflow of a logistics ERP (Login, Quotation, Sales Order, Delivery Order, Purchase Order Customer). Designed positive and negative test cases, validated approvals and cross-module status consistency, and reported defects with reproduction steps, evidence, and severity, accelerating bug resolution for the dev team.",
       technologies: [
@@ -128,8 +127,7 @@ const PORTFOLIO_DATA = {
         },
         {
           label: "See Projects",
-          url: "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing",
-          url: "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing",
+          url: "#",
         },
       ],
       cover: "assets/image-2.png",
@@ -152,11 +150,33 @@ const PORTFOLIO_DATA = {
         },
         {
           label: "See Projects",
-          url: "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing",
-          url: "https://drive.google.com/drive/folders/1W3uqE67m2TggJDXlZYs-ZyTx6S-eFIXM?usp=sharing",
+          url: "https://github.com/Fachrurozi-Alwi/Katalon-CURA-Healthcare-Automation",
         },
       ],
       cover: "assets/image-3.png",
+    },
+    {
+      id: "4",
+      title: "Automation Testing - SauceDemo",
+      description:
+        "Designed a maintainable Playwright framework in TypeScript for SauceDemo using the Page Object Model, reusable test methods, and JSON-driven test data. The suite validates login, product browsing, cart, and checkout behavior, with HTML reports generated after each run.",
+      technologies: [
+        "Playwright",
+        "TypeScript",
+        "Page Object Model",
+        "JSON-driven Testing",
+      ],
+      links: [
+        {
+          github: "Open Repository",
+          url: "https://github.com/Fachrurozi-Alwi",
+        },
+        {
+          label: "See Projects",
+          url: "https://github.com/Fachrurozi-Alwi/Playwright-Automation-Testing-SauceDemo-App",
+        },
+      ],
+      cover: "assets/image-4.png",
     },
   ],
   workExperience: [
