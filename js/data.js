@@ -257,7 +257,7 @@ const PORTFOLIO_DATA = {
       institution: "Nusacodes",
       degree: "Bootcamp QA Engineer",
       description:
-        "Gained practical manual testing experience through QA bootcamp projects, testing OrangeHRM and E-Logistic Javas covering authentication, employee management, purchase requests, and purchase orders.",
+        "In April 2026, I participated in the QA Engineer Bootcamp at Nusacodes, a program that covered QA fundamentals, test case and test scenario design, test execution and bug reporting, API testing with Postman, and mobile app testing. Beyond technical skills, the bootcamp also guided me through building a QA career path and portfolio, and ended with a project showcase where I practiced presenting my testing work. This experience gave me a solid foundation to start my career as a QA engineer.",
       startDate: "Apr 2026",
       endDate: "Jun 2026",
     },
