@@ -327,6 +327,22 @@ const PORTFOLIO_DATA = {
           "Login was rejected and the message 'Login failed, the credentials do not match our records' was displayed",
         status: "Pass",
       },
+      {
+        id: "TC-003",
+        testCase:
+          "Verify User Can Click Button Information Header in the Quotation Header",
+        steps: [
+          "Login with valid Account",
+          "Go to Quotation Menu",
+          "Click Information Header Button",
+          "Verify the Information Header is displayed",
+        ],
+        expected:
+          "Information Header button can be clicked and the Information Header is displayed",
+        actual:
+          "Information Header button cannot be clicked, so the Information Header is not displayed",
+        status: "Fail",
+      },
     ],
     bugReport: {
       id: "BUG-006",
