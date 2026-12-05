@@ -46,7 +46,7 @@ const PORTFOLIO_DATA = {
     location: "Bekasi, Indonesia",
     cvUrl:
       "https://drive.google.com/file/d/1RTe5xTwaTgju5cp2BsIESfoUE-F5kMWX/view?usp=sharing",
-    bio: "I am a passionate Quality Assurance enthusiast focused on manual testing, API testing, and software quality. I enjoy designing test cases, identifying defects, and ensuring applications work as expected. Let's build better software together.",
+    bio: "I'm a junior QA Engineer with hands-on experience in manual testing, API testing with Postman, and test automation with Katalon Studio. I design test cases, track defects in Jira, manage test cycles in TestRail, and work with Trello and Google Sheets to keep testing organized and transparent. I'm eager to grow and help teams ship reliable software.",
   },
   contactInfo: {
     email: "alwicls00@gmail.com",
