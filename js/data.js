@@ -300,7 +300,7 @@ const PORTFOLIO_DATA = {
   qaDocumentation: {
     testCases: [
       {
-        id: "TC-001",
+        id: "TC-LOG-001",
         testCase: "Verify user can log in with valid credentials",
         steps: [
           "Open E-logistic Javas",
@@ -313,7 +313,7 @@ const PORTFOLIO_DATA = {
         status: "Pass",
       },
       {
-        id: "TC-002",
+        id: "TC-LOG-002",
         testCase: "Verify user cannot log in using a invalid username",
         steps: [
           "Open E-Logistic Javas",
@@ -328,7 +328,7 @@ const PORTFOLIO_DATA = {
         status: "Pass",
       },
       {
-        id: "TC-003",
+        id: "TC-QUO-003",
         testCase:
           "Verify User Can Click Button Information Header in the Quotation Header",
         steps: [
@@ -342,6 +342,36 @@ const PORTFOLIO_DATA = {
         actual:
           "Information Header button cannot be clicked, so the Information Header is not displayed",
         status: "Fail",
+      },
+      {
+        id: "TC-QUO-004",
+        testCase: "Verify User Can Create New Quotation with Valid Data",
+        steps: [
+          "Go to Quotation Menu",
+          "Click Create New Quotation",
+          "Fill in all required fields with valid data",
+          "Click Save",
+        ],
+        expected:
+          "Quotation is created successfully and the message 'Quotation successfully saved' is displayed",
+        actual:
+          "Quotation was created successfully and the message 'Quotation successfully saved' was displayed",
+        status: "Pass",
+      },
+      {
+        id: "TC-SO-005",
+        testCase: "Verify User Can Create New Sales Order with Valid Data",
+        steps: [
+          "Go to Sales Order Menu",
+          "Click Create New Sales Order",
+          "Fill in all required fields with valid data",
+          "Click Save",
+        ],
+        expected:
+          "Sales order is created successfully and the message 'Sales orders successfully saved' is displayed",
+        actual:
+          "Sales order was created successfully and the message 'Sales orders successfully saved' was displayed",
+        status: "Pass",
       },
     ],
     bugReport: {
