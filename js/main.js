@@ -121,7 +121,7 @@
   if (sec.banner)
     html +=
       '<section id="home" class="section"><div class="hero">' +
-      '<div class="hero-photo"><img src="assets/profile.png" width="280" height="280" alt="Developer"></div>' +
+      '<div class="hero-photo"><img src="assets/profile.jpeg" width="280" height="280" alt="Developer"></div>' +
       '<div class="hero-text"><h1>Hello, ' +
       esc(p.name) +
       " here 🙌" +
