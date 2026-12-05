@@ -146,6 +146,29 @@ const PORTFOLIO_DATA = {
     },
     {
       id: "3",
+      title: "Automation Testing - ELogistic Javas",
+      description:
+        "After working as a manual tester during my project based a internship, I wanted to go further and automate what I had been testing by hand. So I built a Katalon Studio suite for a logistics ERP in staging, starting with Login, Quotation, Delivery Order, Sales Order, Purchase Orders. For me, QA automation is not just about getting a script to run. It is about making sure every test gives results you can trust.",
+      technologies: [
+        "Katalon Studio",
+        "Groovy",
+        "Selenium WebDriver",
+        "Git & GitHub",
+      ],
+      links: [
+        {
+          github: "Open Repository",
+          url: "https://github.com/Fachrurozi-Alwi",
+        },
+        {
+          label: "See Projects",
+          url: "#",
+        },
+      ],
+      cover: "assets/image-5.png",
+    },
+    {
+      id: "4",
       title: "Automation Testing - Cura Healthcare",
       description:
         "Built an automated end-to-end test suite for the CURA Healthcare web app with Katalon Studio (Groovy, Selenium WebDriver), covering login positive/negative scenarios, appointment booking, and a full Login → Booking → Confirmation → Logout flow. Version-controlled on GitHub.",
@@ -168,7 +191,7 @@ const PORTFOLIO_DATA = {
       cover: "assets/image-3.png",
     },
     {
-      id: "4",
+      id: "5",
       title: "Automation Testing - SauceDemo",
       description:
         "Designed a maintainable Playwright framework in TypeScript for SauceDemo using the Page Object Model, reusable test methods, and JSON-driven test data. The suite validates login, product browsing, cart, and checkout behavior, with HTML reports generated after each run.",
