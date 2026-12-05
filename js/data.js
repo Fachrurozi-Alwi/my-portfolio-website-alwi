@@ -148,7 +148,7 @@ const PORTFOLIO_DATA = {
       id: "3",
       title: "Automation Testing - ELogistic Javas",
       description:
-        "After working as a manual tester during my project based a internship, I wanted to go further and automate what I had been testing by hand. So I built a Katalon Studio suite for a logistics ERP in staging, starting with Login, Quotation, Delivery Order, Sales Order, Purchase Orders. For me, QA automation is not just about getting a script to run. It is about making sure every test gives results you can trust.",
+        "After working as a manual tester during my project based a internship, I wanted to go further and automate what I had been testing by hand. So I built a Katalon Studio suite for a logistics ERP in staging, starting with Login, Quotation, Delivery Order, Sales Order, and Purchase Orders. For me, QA automation is not just about getting a script to run. It is about making sure every test gives results you can trust.",
       technologies: [
         "Katalon Studio",
         "Groovy",
@@ -301,27 +301,30 @@ const PORTFOLIO_DATA = {
     testCases: [
       {
         id: "TC-001",
-        scenario: "Login with valid credentials",
         testCase: "Verify user can log in with valid credentials",
         steps: [
-          "Open E-logistic Web",
-          "Input Valid Username & Valid Password",
+          "Open E-logistic Javas",
+          "Input Username",
+          "Input Password",
           "Click Login",
         ],
         expected: "User successfully logged in and redirected to dashboard",
+        actual: "User successfully logged in and was redirected to dashboard",
         status: "Pass",
       },
       {
         id: "TC-002",
-        scenario: "Login with invalid username",
         testCase: "Verify user cannot log in using a invalid username",
         steps: [
-          "Open E-Logistic Web",
-          "Input Username Invalid & Input Password Valid",
+          "Open E-Logistic Javas",
+          "Input Username",
+          "Input Password",
           "Click Login",
         ],
         expected:
-          "User cannot log in using a invalid username and validation messages at 'login failed, the credentials do not match our records'",
+          "Login is rejected and the message 'Login failed, the credentials do not match our records' is displayed",
+        actual:
+          "Login was rejected and the message 'Login failed, the credentials do not match our records' was displayed",
         status: "Pass",
       },
     ],
