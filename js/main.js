@@ -328,6 +328,14 @@
           esc(b.attachment.label) +
           "</a>",
       ) +
+      field(
+        "Report",
+        '<a class="doc-link" href="' +
+          esc(b.attachment2.url) +
+          '" target="_blank" rel="noopener">' +
+          esc(b.attachment2.label) +
+          "</a>",
+      ) +
       "</div></div>" +
       '<h3 class="sub-title">API Testing</h3>' +
       '<div class="card"><div class="table-wrap"><table class="doc-table"><thead><tr>' +
