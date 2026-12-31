@@ -218,7 +218,7 @@ const PORTFOLIO_DATA = {
     {
       id: "1",
       company: "PT Global Media Visual",
-      companyWebsite: "#!",
+      companyWebsite: "https://tv.comofootball.com/",
       role: "Software Quality Assurance Manual Tester | Como TV",
       startDate: "21 Des 2026",
       endDate: "Present",
